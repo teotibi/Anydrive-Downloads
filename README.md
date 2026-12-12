@@ -62,7 +62,16 @@ Nella pagina delle release c'è anche il pacchetto `.deb` per Ubuntu e Debian.
 
 Google non permette ai programmi di entrare in Drive con email e password: al primo collegamento AnyDrive apre la pagina di accesso di Google, scegli l'account e accetti. Una volta sola per account; poi AnyDrive rinnova l'accesso da solo e custodisce le chiavi nel portachiavi del sistema.
 
-Per ora serve un progetto Google Cloud personale (Client ID di tipo «App desktop»): la guida passo passo è dentro l'app, nella finestra «Aggiungi account Google Drive».
+Per ora serve un progetto Google Cloud personale, gratuito, da preparare una volta sola:
+
+1. Vai su <https://console.cloud.google.com/> e crea un progetto (es. «AnyDrive»).
+2. **API e servizi → Libreria** → cerca **Google Drive API** → *Abilita*.
+3. **API e servizi → Schermata consenso OAuth** → tipo *Esterno* → compila nome e email → aggiungi il tuo indirizzo (e gli altri account che userai) tra gli *utenti di test*.
+4. Sempre lì, **Pubblica l'app** («In produzione»): se resta in «Test», Google fa scadere l'accesso dopo 7 giorni. Per uso personale non serve la verifica; comparirà l'avviso «app non verificata»: *Avanzate → Vai a AnyDrive*.
+5. **Credenziali → Crea credenziali → ID client OAuth** → tipo **App desktop** → copia **Client ID** e **Client secret**.
+6. In AnyDrive: **Aggiungi account Google Drive** → apri «Google Cloud», incolla Client ID e Client secret (restano nel portachiavi del sistema) → inserisci l'email → *Salva e accedi con Google*.
+
+Il Client secret è tuo: non condividerlo e non pubblicarlo.
 
 <!-- CHANGELOG_START -->
 <!-- CHANGELOG_END -->
