@@ -74,6 +74,81 @@ Per ora serve un progetto Google Cloud personale, gratuito, da preparare una vol
 Il Client secret è tuo: non condividerlo e non pubblicarlo.
 
 <!-- CHANGELOG_START -->
+## Cosa c'è di nuovo in v0.1.0
+
+### macOS
+
+AnyDrive 0.1.0 per Mac (Apple Silicon e Intel)
+Software di proprietà di Matteo Tibiletti
+
+Installazione
+1. Apri AnyDrive-0.1.0-mac.dmg
+2. Trascina AnyDrive nella cartella Applicazioni
+3. Al primo avvio fai clic destro su AnyDrive > Apri > Apri
+   (l'app non è ancora firmata con un certificato Apple a pagamento)
+
+Al primo avvio AnyDrive aggiunge nel Finder la voce
+«Sincronizza con AnyDrive…» (clic destro su una cartella > Azioni rapide).
+Se non compare: Impostazioni di Sistema > Estensioni > Finder > Azioni rapide.
+
+Per collegare Google Drive serve un Client ID Google Cloud di tipo «App desktop»:
+la guida passo passo è nella pagina di download:
+https://github.com/teotibi/Anydrive-Downloads#collegare-google-drive
+
+Requisiti: macOS 10.13 o successivo (provato finora solo su un Mac Apple Silicon recente).
+
+
+### Windows
+
+AnyDrive 0.1.0 per Windows (64 bit)
+Software di proprietà di Matteo Tibiletti
+
+Installazione
+1. Fai doppio clic su AnyDrive-Setup-0.1.0-windows.exe
+2. Se Windows mostra "Windows ha protetto il PC", scegli "Ulteriori informazioni" > "Esegui comunque"
+   (il programma non è ancora firmato con un certificato a pagamento)
+3. Segui la procedura guidata; troverai AnyDrive nel menu Start.
+   Se sul PC manca Microsoft Edge WebView2, l'installer lo scarica da solo
+   (su Windows 10 e 11 aggiornati è già presente).
+
+Su Windows non c'è la voce nel tasto destro: le cartelle si aggiungono dalla
+finestra principale. Da riga di comando: anydrive --link "C:\percorso\cartella"
+
+Per collegare Google Drive serve un Client ID Google Cloud di tipo «App desktop»:
+la guida passo passo è nella pagina di download:
+https://github.com/teotibi/Anydrive-Downloads#collegare-google-drive
+
+Requisiti: Windows 10 o 11, 64 bit.
+Prima versione: su Windows è stata compilata ma non ancora provata a fondo.
+
+
+### Linux
+
+AnyDrive 0.1.0 per Linux (64 bit)
+Software di proprietà di Matteo Tibiletti
+
+Uso con AppImage (non serve installare nulla)
+1. Rendi eseguibile il file:   chmod +x AnyDrive-0.1.0-linux.AppImage
+   (oppure: clic destro > Proprietà > Permessi > "Consenti l'esecuzione come programma")
+2. Avvialo con doppio clic o dal terminale:   ./AnyDrive-0.1.0-linux.AppImage
+   Se il sistema chiede FUSE:   sudo apt install libfuse2    (Ubuntu/Debian)
+   oppure:   ./AnyDrive-0.1.0-linux.AppImage --appimage-extract  e poi  ./squashfs-root/AppRun
+
+In alternativa, su Ubuntu e Debian, il pacchetto AnyDrive-0.1.0-linux.deb:
+   sudo apt install ./AnyDrive-0.1.0-linux.deb
+
+Su Linux non c'è la voce nel tasto destro: le cartelle si aggiungono dalla
+finestra principale. Da riga di comando: anydrive --link /percorso/cartella
+Le chiavi di accesso vanno nel portachiavi del sistema (GNOME Keyring / KWallet).
+
+Per collegare Google Drive serve un Client ID Google Cloud di tipo «App desktop»:
+la guida passo passo è nella pagina di download:
+https://github.com/teotibi/Anydrive-Downloads#collegare-google-drive
+
+Requisiti: Linux 64 bit (x86_64), compilato su Ubuntu 22.04.
+Prima versione: su Linux è stata provata solo in un ambiente di prova, non su un PC vero.
+
+
 <!-- CHANGELOG_END -->
 
 ## Limitazioni
